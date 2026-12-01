@@ -16,7 +16,8 @@ Each estimator outputs the estimate and variance for a given target variable.
 \item \code{\link{RDomainEstimate}}
 \item \code{\link{MCSubRBEstimate}}
 \item \code{\link{MCSubRBDomainEstimate}}
-\item \code{\link{biasVarianceEstimate}}
+\item \code{\link{MCSubRBMSEEstimate}}
+\item \code{\link{MCSubRBMSEDomainEstimate}}
 \item \code{\link{predictionEstimate}}
 \item \code{\link{predictionDomainEstimate}}
 \item \code{\link{preTrainedEstimate}}

@@ -154,8 +154,8 @@ getPredictions.H2OModeler <- function(object, data, subSet = NULL) {
   predictions <-do.call(getFromNamespace("h2o.predict", "h2o"), arguments)
   switch (class(object)[3],
           "classifierModeler" = {
-            output <- as.matrix(predictions[,-1])#Remove first colum
-            colnames(output) <- object$class_names
+            output <- as.matrix(predictions[object$class_names])#Remove first colum
+            #colnames(output) <- object$class_names
           },
           "regressorModeler" = {
             output <- as.matrix(predictions)[,1, drop=FALSE]
